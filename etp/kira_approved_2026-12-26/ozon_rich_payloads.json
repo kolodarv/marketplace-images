@@ -1,0 +1,390 @@
+{
+ "010-044": {
+  "version": 0.2,
+  "content": [
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044/rich/rich01_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044/rich/rich01_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Презентация товара",
+      "text": {
+       "content": [
+        "Монтажная коробка ETP 010-044 — практичная основа для скрытой установки розеток, выключателей и диммеров. Безгалогенный корпус из полипропилена рассчитан на подштукатурный монтаж в капитальных стенах."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044/rich/rich02_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044/rich/rich02_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Стыковка и многопостовые рамки",
+      "text": {
+       "content": [
+        "Стыковочные узлы позволяют объединять несколько коробок в общий блок под многопостовую рамку. Это помогает заранее организовать группу розеток или выключателей на одной стене."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044/rich/rich03_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044/rich/rich03_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Семь вводов и материал",
+      "text": {
+       "content": [
+        "Семь отверстий предназначены для ввода гофрированных, гладких или армированных труб при прокладке силовых и слаботочных сетей. Повышенная прочность корпуса из полипропилена HF помогает сохранить форму при затягивании крепежа."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044/rich/rich04_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044/rich/rich04_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Выбор глубины 40 мм",
+      "text": {
+       "content": [
+        "Модель глубиной 40 мм подходит для электроустановочных механизмов при скрытом монтаже в бетонных, кирпичных и блочных стенах. Степень защиты IP20 рассчитана на сухие отапливаемые помещения; саморезы уже входят в комплект."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "010-060": {
+  "version": 0.2,
+  "content": [
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060/rich/rich01_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060/rich/rich01_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Презентация товара",
+      "text": {
+       "content": [
+        "Углублённая установочная коробка ETP 010-060 создаёт больше пространства для подключения розеток и выключателей. Модель рассчитана на скрытый подштукатурный монтаж в бетонных, кирпичных и блочных стенах."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060/rich/rich02_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060/rich/rich02_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Больше места внутри",
+      "text": {
+       "content": [
+        "Увеличенная глубина позволяет удобнее разместить запас провода и подключить более габаритные механизмы, включая диммеры и таймеры. Повышенная прочность корпуса помогает избежать деформации при затягивании крепежа."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060/rich/rich03_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060/rich/rich03_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Семь вводов и материал",
+      "text": {
+       "content": [
+        "Семь входных отверстий диаметром 20 мм рассчитаны на гофрированные, гладкие и армированные трубы. Корпус выполнен из безгалогенного полипропилена HF и предназначен для сухих отапливаемых помещений."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060/rich/rich04_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060/rich/rich04_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Выбор глубины 60 мм",
+      "text": {
+       "content": [
+        "При диаметре 68 мм такая глубина оставляет больше места для проводки и модулей управления. В комплект входят саморезы; защита IP20 рассчитана на сухие помещения."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "010-044х8": {
+  "version": 0.2,
+  "content": [
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044%D1%858/rich/rich01_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044%D1%858/rich/rich01_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Комплект из восьми коробок",
+      "text": {
+       "content": [
+        "Восемь установочных коробок ETP 010-044 позволяют заранее подготовить несколько электроточек в одном заказе. Каждая рассчитана на скрытый подштукатурный монтаж и укомплектована саморезами."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044%D1%858/rich/rich02_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044%D1%858/rich/rich02_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Стыковка в блоки",
+      "text": {
+       "content": [
+        "Стыковочные узлы на каждой коробке помогают собирать их в блоки под многопостовые рамки. Это удобно при планировании группы розеток или выключателей с межцентровым расстоянием 71 мм."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044%D1%858/rich/rich03_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044%D1%858/rich/rich03_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Семь вводов и материал",
+      "text": {
+       "content": [
+        "Внутри каждой коробки предусмотрено семь входных отверстий под трубы диаметром 20 мм и саморезы для крепления механизма. Безгалогенный полипропилен HF устойчив к деформации при затягивании крепежа."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044%D1%858/rich/rich04_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-044%D1%858/rich/rich04_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Глубина 40 мм",
+      "text": {
+       "content": [
+        "Такая глубина при диаметре 68 мм подходит для скрытой установки розеток, выключателей и диммеров в капитальных стенах. Восемь штук в наборе помогают закрыть несколько монтажных точек."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "010-060х8": {
+  "version": 0.2,
+  "content": [
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060%D1%858/rich/rich01_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060%D1%858/rich/rich01_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Комплект из восьми углублённых коробок",
+      "text": {
+       "content": [
+        "Восемь коробок ETP 010-060 помогают заранее подготовить сразу несколько электроточек. Каждая рассчитана на скрытый монтаж в бетонных, кирпичных и блочных стенах."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060%D1%858/rich/rich02_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060%D1%858/rich/rich02_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Больше пространства для подключения",
+      "text": {
+       "content": [
+        "Увеличенная глубина даёт больше места для запаса провода и размещения диммеров, таймеров и модулей управления. Комплект удобно использовать при планировании группы розеток или нескольких постов освещения."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060%D1%858/rich/rich03_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060%D1%858/rich/rich03_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Семь вводов и полипропилен HF",
+      "text": {
+       "content": [
+        "Семь входных отверстий диаметром 20 мм предназначены для гофрированных, гладких и армированных труб. Безгалогенный материал корпуса снижает токсичность дыма при горении, а повышенная прочность помогает при затягивании крепежа."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   },
+   {
+    "widgetName": "raShowcase",
+    "type": "billboard",
+    "blocks": [
+     {
+      "img": {
+       "src": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060%D1%858/rich/rich04_desktop_1416x708.jpg",
+       "srcMobile": "https://raw.githubusercontent.com/kolodarv/marketplace-images/main/etp/kira_approved_2026-12-25/010-060%D1%858/rich/rich04_mobile_640x640.jpg",
+       "width": 1416,
+       "height": 708,
+       "widthMobile": 640,
+       "heightMobile": 640
+      },
+      "title": "Глубина 60 мм в наборе из восьми штук",
+      "text": {
+       "content": [
+        "Восемь коробок позволяют оснастить несколько точек подключения за один заказ. Каждая подходит для более габаритных механизмов; IP20 рассчитана на сухие отапливаемые помещения, саморезы входят в комплект."
+       ],
+       "theme": "default"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
